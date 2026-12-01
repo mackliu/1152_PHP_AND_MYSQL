@@ -1,0 +1,70 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #f8fafc);
+    color: #1e293b;
+    min-height: 100vh;
+}
+a { color: inherit; text-decoration: none; }
+
+/* 上方導覽列 */
+.nav {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 0 24px; height: 60px;
+    background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.06);
+}
+.nav .logo { font-size: 20px; font-weight: bold; color: #4f46e5; }
+.nav .links a {
+    margin-left: 12px; padding: 8px 18px; border-radius: 6px;
+    border: 1px solid #4f46e5; color: #4f46e5; transition: .2s;
+}
+.nav .links a:hover, .nav .links a.primary { background: #4f46e5; color: #fff; }
+.nav .links a.primary:hover { background: #4338ca; }
+
+/* 首頁主視覺 */
+.hero { text-align: center; padding: 120px 20px; }
+.hero h1 { font-size: 40px; margin-bottom: 16px; }
+.hero p { font-size: 18px; color: #64748b; margin-bottom: 32px; }
+.hero .btn { display: inline-block; width: auto; padding: 12px 32px; margin: 0 6px; }
+
+/* 表單卡片 */
+.card {
+    width: 400px; max-width: calc(100% - 32px);
+    margin: 60px auto; padding: 36px 32px;
+    background: #fff; border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+.card h2 { text-align: center; margin-bottom: 24px; color: #4f46e5; }
+.row { margin-bottom: 16px; }
+.row label { display: block; margin-bottom: 6px; font-size: 14px; color: #475569; }
+.row input {
+    width: 100%; padding: 10px 12px; font-size: 15px;
+    border: 1px solid #cbd5e1; border-radius: 6px; outline: none;
+}
+.row input:focus { border-color: #4f46e5; box-shadow: 0 0 0 3px rgba(79,70,229,.15); }
+.btns { display: flex; gap: 10px; margin-top: 24px; }
+
+/* 按鈕 */
+.btn {
+    flex: 1; width: 100%; padding: 10px; font-size: 15px; text-align: center;
+    border: none; border-radius: 6px; cursor: pointer;
+    background: #4f46e5; color: #fff; transition: .2s;
+}
+.btn:hover { background: #4338ca; }
+.btn.gray { background: #e2e8f0; color: #334155; }
+.btn.gray:hover { background: #cbd5e1; }
+
+.msg {
+    padding: 10px; margin-bottom: 16px; border-radius: 6px; text-align: center;
+    background: #fee2e2; color: #b91c1c;
+}
+.tip { text-align: center; margin-top: 16px; font-size: 14px; color: #64748b; }
+.tip a { color: #4f46e5; }
+
+/* 會員中心 */
+.welcome { text-align: center; }
+.welcome .avatar {
+    width: 80px; height: 80px; line-height: 80px; margin: 0 auto 16px;
+    border-radius: 50%; background: #4f46e5; color: #fff; font-size: 32px;
+}
+.welcome p { color: #64748b; margin-bottom: 24px; }
